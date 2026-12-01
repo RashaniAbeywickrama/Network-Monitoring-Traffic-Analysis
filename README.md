@@ -72,7 +72,7 @@ Investigate network traffic using Wireshark Statistics features, including Proto
 
 ## Results and Evidence
 
-Screenshots, selected packet captures and troubleshooting reports will be added as the practical exercises are completed.
+Screenshots, selected packet captures and troubleshooting reports 
 
 ## Learning Outcomes
 
