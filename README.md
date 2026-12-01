@@ -81,7 +81,3 @@ Screenshots, selected packet captures and troubleshooting reports will be added 
 - Basic network monitoring and connectivity testing.
 - Systematic network troubleshooting.
 - Technical documentation and reporting.
-
-## Project Status
-
-In Progress
